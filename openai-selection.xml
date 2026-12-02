@@ -5,7 +5,23 @@
     <link>https://openai.com/news</link>
     <description>OpenAI News から選別された記事フィード</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 08:46:37 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 15:21:35 GMT</lastBuildDate>
+    <item>
+      <title>ChatGPTでより多くの人にDotsを提供(Bringing dots to more people in ChatGPT)</title>
+      <description>Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.</description>
+      <link>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</link>
+      <guid isPermaLink="true">https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</guid>
+      <category>Product</category>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>OpenAIとAWS、re:Inventでパートナーシップを拡大(OpenAI and AWS expand partnership at re:Invent)</title>
+      <description>OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.</description>
+      <link>https://openai.com/index/openai-aws-reinvent-2026</link>
+      <guid isPermaLink="true">https://openai.com/index/openai-aws-reinvent-2026</guid>
+      <category>Company</category>
+      <pubDate>Tue, 01 Dec 2026 16:30:00 GMT</pubDate>
+    </item>
     <item>
       <title>GPT-6モデルが固有のタンパク質設計能力を実証(GPT-6 models demonstrate intrinsic protein-design capabilities)</title>
       <description>GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.</description>
