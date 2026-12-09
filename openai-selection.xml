@@ -5,7 +5,23 @@
     <link>https://openai.com/news</link>
     <description>OpenAI News から選別された記事フィード</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 06:17:41 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 03:57:39 GMT</lastBuildDate>
+    <item>
+      <title>重大な脆弱性に対する協調的な対応の拡大(Scaling a coordinated response to critical vulnerabilities)</title>
+      <description>Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.</description>
+      <link>https://openai.com/index/vulnerability-response-with-ai</link>
+      <guid isPermaLink="true">https://openai.com/index/vulnerability-response-with-ai</guid>
+      <category>Security</category>
+      <pubDate>Tue, 08 Dec 2026 18:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Millennium、OpenAIのモデルと専門知識へのアクセスを拡大(Millennium expands access to OpenAI models and expertise)</title>
+      <description>Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.</description>
+      <link>https://openai.com/index/millennium-expands-openai-access</link>
+      <guid isPermaLink="true">https://openai.com/index/millennium-expands-openai-access</guid>
+      <category>Company</category>
+      <pubDate>Tue, 08 Dec 2026 05:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>暗号技術の最近の進展に関するOpenAIとAnthropicからの共同声明(Joint statement from OpenAI and Anthropic on recent advances in cryptography)</title>
       <description>OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.</description>
