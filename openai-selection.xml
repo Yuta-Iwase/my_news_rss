@@ -5,7 +5,23 @@
     <link>https://openai.com/news</link>
     <description>OpenAI News から選別された記事フィード</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 03:57:39 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:58:38 GMT</lastBuildDate>
+    <item>
+      <title>OpenAIとMoonshot、暴力関連の危害防止に向けた早期介入導入で提携(OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm)</title>
+      <description>Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.</description>
+      <link>https://openai.com/index/violence-interventions-in-chatgpt</link>
+      <guid isPermaLink="true">https://openai.com/index/violence-interventions-in-chatgpt</guid>
+      <category>Safety and Alignment</category>
+      <pubDate>Wed, 09 Dec 2026 18:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>AIはどれくらいの水と電気を使用するのか？(How much water and electricity does AI use?)</title>
+      <description>New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.</description>
+      <link>https://openai.com/index/how-much-water-and-electricity-does-ai-use</link>
+      <guid isPermaLink="true">https://openai.com/index/how-much-water-and-electricity-does-ai-use</guid>
+      <category>Global Affairs</category>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>重大な脆弱性に対する協調的な対応の拡大(Scaling a coordinated response to critical vulnerabilities)</title>
       <description>Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.</description>
