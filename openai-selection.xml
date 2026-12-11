@@ -5,7 +5,30 @@
     <link>https://openai.com/news</link>
     <description>OpenAI News から選別された記事フィード</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 07:58:38 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 09:30:44 GMT</lastBuildDate>
+    <item>
+      <title>Investing in San Francisco</title>
+      <description>OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.</description>
+      <link>https://openai.com/index/investing-in-san-francisco-housing</link>
+      <guid isPermaLink="true">https://openai.com/index/investing-in-san-francisco-housing</guid>
+      <category>Global Affairs</category>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Honoring human rights defenders</title>
+      <description>On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.</description>
+      <link>https://openai.com/index/honoring-human-rights-defenders</link>
+      <guid isPermaLink="true">https://openai.com/index/honoring-human-rights-defenders</guid>
+      <category>Global Affairs</category>
+      <pubDate>Thu, 10 Dec 2026 14:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Additional privacy information for Australian users</title>
+      <description>Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.</description>
+      <link>https://openai.com/policies/au-privacy-information</link>
+      <guid isPermaLink="true">https://openai.com/policies/au-privacy-information</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>OpenAIとMoonshot、暴力関連の危害防止に向けた早期介入導入で提携(OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm)</title>
       <description>Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.</description>
