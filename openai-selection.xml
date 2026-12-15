@@ -5,7 +5,30 @@
     <link>https://openai.com/news</link>
     <description>OpenAI News から選別された記事フィード</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 08:23:01 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:30:05 GMT</lastBuildDate>
+    <item>
+      <title>OpenAIとNORAD、「サンタ追跡」にさらなる休日の魔法をもたらす(OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”)</title>
+      <description>Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.</description>
+      <link>https://openai.com/index/norad-tracks-santa-2026</link>
+      <guid isPermaLink="true">https://openai.com/index/norad-tracks-santa-2026</guid>
+      <pubDate>Mon, 14 Dec 2026 20:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Skydiveのご紹介(Meet Skydive)</title>
+      <description>Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.</description>
+      <link>https://openai.com/index/meet-skydive</link>
+      <guid isPermaLink="true">https://openai.com/index/meet-skydive</guid>
+      <category>Product</category>
+      <pubDate>Mon, 14 Dec 2026 18:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>保険が答えとなるのか？(Is insurance the answer?)</title>
+      <description>Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.</description>
+      <link>https://openai.com/index/is-insurance-the-answer</link>
+      <guid isPermaLink="true">https://openai.com/index/is-insurance-the-answer</guid>
+      <category>Intelligence Age</category>
+      <pubDate>Mon, 14 Dec 2026 18:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>GPT-6.3 Astraの紹介(Introducing GPT‑6.3 Astra)</title>
       <description>We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.</description>
