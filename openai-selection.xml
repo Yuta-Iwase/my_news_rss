@@ -5,7 +5,23 @@
     <link>https://openai.com/news</link>
     <description>OpenAI News から選別された記事フィード</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:30:05 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 08:51:38 GMT</lastBuildDate>
+    <item>
+      <title>判断のバブル(The judgement bubble)</title>
+      <description>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</description>
+      <link>https://openai.com/index/the-judgement-bubble</link>
+      <guid isPermaLink="true">https://openai.com/index/the-judgement-bubble</guid>
+      <category>Intelligence Age</category>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>動的ウィアードマシンプログラミング(Dynamic Weird Machine Programming)</title>
+      <description>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</description>
+      <link>https://openai.com/index/dynamic-weird-machine-programming</link>
+      <guid isPermaLink="true">https://openai.com/index/dynamic-weird-machine-programming</guid>
+      <category>Research</category>
+      <pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>OpenAIとNORAD、「サンタ追跡」にさらなる休日の魔法をもたらす(OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”)</title>
       <description>Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.</description>
