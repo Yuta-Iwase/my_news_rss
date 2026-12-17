@@ -5,7 +5,15 @@
     <link>https://www.anthropic.com/news</link>
     <description>Anthropic News から選別された記事フィード</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:40:22 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 22:37:09 GMT</lastBuildDate>
+    <item>
+      <title>Claude Conjecturesの紹介(Introducing Claude Conjectures)</title>
+      <link>https://www.anthropic.com/conjectures</link>
+      <description>Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.</description>
+      <guid isPermaLink="false">https://www.anthropic.com/conjectures</guid>
+      <category>Research</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Anthropicが新規株式公開に向けたロードショーを開始(Anthropic launches roadshow for proposed initial public offering)</title>
       <link>https://www.anthropic.com/news/roadshow-launch</link>
