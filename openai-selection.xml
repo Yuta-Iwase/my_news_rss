@@ -5,7 +5,31 @@
     <link>https://openai.com/news</link>
     <description>OpenAI News から選別された記事フィード</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 22:37:07 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 22:32:28 GMT</lastBuildDate>
+    <item>
+      <title>ループにとどまる：エージェントを介したAI研究における人間の監視の測定(Staying in the loop: Measuring human oversight of agent-mediated AI research)</title>
+      <description>&lt;p&gt;OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.&lt;/p&gt;</description>
+      <link>https://openai.com/index/human-oversight-of-ai-research</link>
+      <guid isPermaLink="true">https://openai.com/index/human-oversight-of-ai-research</guid>
+      <category>Research</category>
+      <pubDate>Fri, 18 Dec 2026 11:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>ChatGPTにおけるインテリジェントUIの構築方法(How we built Intelligent UI in ChatGPT)</title>
+      <description>&lt;p&gt;Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.&lt;/p&gt;</description>
+      <link>https://openai.com/index/how-we-built-intelligent-ui</link>
+      <guid isPermaLink="true">https://openai.com/index/how-we-built-intelligent-ui</guid>
+      <category>Engineering</category>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>全二重ビデオ対応の「GPT-Live-1.2」を発表(Introducing GPT-Live-1.2 with full-duplex video)</title>
+      <description>&lt;p&gt;GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.&lt;/p&gt;</description>
+      <link>https://openai.com/index/introducing-gpt-live-1-2</link>
+      <guid isPermaLink="true">https://openai.com/index/introducing-gpt-live-1-2</guid>
+      <category>Release</category>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>世界選挙後レポート(Global post-election report)</title>
       <description>&lt;p&gt;OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.&lt;/p&gt;</description>
