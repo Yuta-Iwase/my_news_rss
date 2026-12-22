@@ -5,7 +5,31 @@
     <link>https://openai.com/news</link>
     <description>OpenAI News から選別された記事フィード</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 22:00:35 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:05:58 GMT</lastBuildDate>
+    <item>
+      <title>OpenAI Voyagerの紹介(Introducing OpenAI Voyager)</title>
+      <description>&lt;p&gt;OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.&lt;/p&gt;</description>
+      <link>https://openai.com/index/voyager</link>
+      <guid isPermaLink="true">https://openai.com/index/voyager</guid>
+      <category>Release</category>
+      <pubDate>Mon, 21 Dec 2026 14:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>GPT-Adaが物理学者の長年の問題解決に貢献(GPT-Ada helps physicists make progress on decades-old problems)</title>
+      <description>&lt;p&gt;In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.&lt;/p&gt;</description>
+      <link>https://openai.com/index/gpt-ada-physics</link>
+      <guid isPermaLink="true">https://openai.com/index/gpt-ada-physics</guid>
+      <category>Science</category>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>次世代のゲーム開発(The next generation of game development)</title>
+      <description>&lt;p&gt;OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.&lt;/p&gt;</description>
+      <link>https://openai.com/index/next-generation-game-development</link>
+      <guid isPermaLink="true">https://openai.com/index/next-generation-game-development</guid>
+      <category>Publication</category>
+      <pubDate>Mon, 21 Dec 2026 05:44:00 GMT</pubDate>
+    </item>
     <item>
       <title>ループにとどまる：エージェントを介したAI研究における人間の監視の測定(Staying in the loop: Measuring human oversight of agent-mediated AI research)</title>
       <description>&lt;p&gt;OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.&lt;/p&gt;</description>
