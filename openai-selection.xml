@@ -5,7 +5,23 @@
     <link>https://openai.com/news</link>
     <description>OpenAI News から選別された記事フィード</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 01:05:58 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 23:37:16 GMT</lastBuildDate>
+    <item>
+      <title>OpenAIの安全性ケースに対するアプローチの最新情報(An update on OpenAI’s approach to safety cases)</title>
+      <description>&lt;p&gt;OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.&lt;/p&gt;</description>
+      <link>https://openai.com/index/openai-safety-cases-update</link>
+      <guid isPermaLink="true">https://openai.com/index/openai-safety-cases-update</guid>
+      <category>Safety and Alignment</category>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>カナダでのOpenAIオフィス開設(Opening an OpenAI Office in Canada)</title>
+      <description>&lt;p&gt;OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.&lt;/p&gt;</description>
+      <link>https://openai.com/index/opening-an-openai-office-in-canada</link>
+      <guid isPermaLink="true">https://openai.com/index/opening-an-openai-office-in-canada</guid>
+      <category>Company</category>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>OpenAI Voyagerの紹介(Introducing OpenAI Voyager)</title>
       <description>&lt;p&gt;OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.&lt;/p&gt;</description>
