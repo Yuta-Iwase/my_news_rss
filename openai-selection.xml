@@ -5,7 +5,15 @@
     <link>https://openai.com/news</link>
     <description>OpenAI News から選別された記事フィード</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 23:37:16 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 23:36:24 GMT</lastBuildDate>
+    <item>
+      <title>世界をアニメーション化する(Animating worlds)</title>
+      <description>&lt;p&gt;A deeper preview of how artists can use AI to create and refine fully editable animations.&lt;/p&gt;</description>
+      <link>https://openai.com/index/animating-worlds</link>
+      <guid isPermaLink="true">https://openai.com/index/animating-worlds</guid>
+      <category>Research</category>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>OpenAIの安全性ケースに対するアプローチの最新情報(An update on OpenAI’s approach to safety cases)</title>
       <description>&lt;p&gt;OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.&lt;/p&gt;</description>
